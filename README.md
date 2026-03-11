@@ -1,0 +1,1 @@
+Insufficient information: The repository code and folder structure were not provided, so I cannot reliably generate the detailed README sections (Architecture, Key Components, Tech Stack, Flow of Operation, Interaction, Deployment) without risking placeholders or inaccurate content.
